@@ -55,13 +55,6 @@ setup_fonts() {
 }
 step "fonts" setup_fonts
 
-# Claude Code global instructions
-setup_claude() {
-  mkdir -p ~/.claude
-  ln -fs "$DOTFILES_DIR/claude/CLAUDE.md" ~/.claude/CLAUDE.md
-}
-step "claude" setup_claude
-
 # iTerm: load prefs from the repo
 setup_iterm() {
   defaults write com.googlecode.iterm2 PrefsCustomFolder -string "$DOTFILES_DIR/iterm"
@@ -73,6 +66,7 @@ step "iterm" setup_iterm
 step "zsh" "$DOTFILES_DIR/zsh/setup.sh"
 step "nvim" "$DOTFILES_DIR/nvim/setup.sh"
 step "herdr" "$DOTFILES_DIR/herdr/setup.sh"
+step "claude" "$DOTFILES_DIR/claude/setup.sh"
 
 echo ""
 if [ ${#failed[@]} -gt 0 ]; then
