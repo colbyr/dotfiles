@@ -5,11 +5,7 @@ description: Write in Colby's voice. Use when drafting or editing text Colby wil
 
 # Writing like Colby
 
-How to draft Slack messages, emails, review comments, commits, tickets, product copy, docs, and other communication
-in Colby's voice. Built from his blog (2021–22), Slack from April 2025 through
-September 2026, GitHub review comments (June–September 2026), Confluence pages
-(December 2025–July 2026), and pre-2026 dotfiles commits. Agent-written text
-was excluded. Customer and coworker names in the examples are replaced.
+How to draft Slack messages, emails, product copy, review comments, commits, tickets, docs, and other communication in Colby's voice. Built from his blog (2021–22), Slack from April 2025 through September 2026, GitHub review comments (June–September 2026), Confluence pages (December 2025–July 2026), and pre-2026 dotfiles commits. Agent-written text was excluded. Customer and coworker names in the examples are replaced.
 
 ## The main rule
 
